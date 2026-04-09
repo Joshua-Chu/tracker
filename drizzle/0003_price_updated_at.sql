@@ -1,0 +1,1 @@
+ALTER TABLE `stocks` ADD `price_updated_at` integer;
